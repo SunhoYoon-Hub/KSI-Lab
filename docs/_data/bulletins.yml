@@ -7,6 +7,7 @@
   summary: "개인 연구 기록을 이어가기 위해 기존 KSI Research Hub를 복제해 KSI-Lab을 열었습니다. 분리 이전의 연구와 소식, 질문의 별자리와 주제어 표본실은 이곳에 보존합니다. 기존 KSI는 2-2 학급 탐구를 메인에 통합했으며, 두 사이트의 기록은 앞으로 각각 관리합니다."
   featured: true
   url: "https://sunhoyoon-hub.github.io/KSI-Research-Hub/"
+  external: true
   link_label: "기존 KSI Research Hub 보기"
 
 - date: "2026-10-24"
