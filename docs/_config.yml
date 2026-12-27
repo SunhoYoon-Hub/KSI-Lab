@@ -2,9 +2,9 @@ title: KSI Research Hub
 description: Connecting student research, peer review, revision, and publication.
 lang: ko-KR
 url: "https://sunhoyoon-hub.github.io"
-baseurl: "/KSI-Research-Hub"
+baseurl: "/KSI-Lab"
 markdown: kramdown
 contact_email: "ksiresearchhub@gmail.com"
 # Cloudflare Worker and D1 are installed.
-visitor_counter_enabled: true
+visitor_counter_enabled: false
 visitor_counter_endpoint: "https://ksi-visitor-counter.ksiresearchhub.workers.dev/v1/visits"
